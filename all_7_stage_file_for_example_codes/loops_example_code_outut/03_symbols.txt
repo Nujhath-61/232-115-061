@@ -1,0 +1,27 @@
+functions:
+  main: int (void) definitions=1 at 1:5
+scopes:
+  s0 kind=function parent=- depth=0 function=main
+  s1 kind=for parent=s0 depth=1 function=main
+  s2 kind=block parent=s1 depth=2 function=main
+  s3 kind=block parent=s2 depth=3 function=main
+  s4 kind=block parent=s0 depth=1 function=main
+objects:
+  v0 local sum scope=s0 depth=0 at 2:5
+  v1 local touched scope=s0 depth=0 at 3:5
+  v2 local i scope=s1 depth=1 at 4:10
+  v3 local sum scope=s3 depth=3 at 6:11
+resolutions:
+  4:21 i -> v2
+  4:33 i -> v2
+  4:29 i -> v2
+  5:13 i -> v2
+  6:30 sum -> v3
+  6:24 sum -> v3
+  7:15 sum -> v0
+  7:21 i -> v2
+  7:9 sum -> v0
+  9:15 touched -> v1
+  10:15 touched -> v1
+  11:9 sum -> v0
+  12:9 touched -> v1
