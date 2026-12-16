@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+*.s
+*.o
+*.ll
+*.ssa
+*.exe
+*.tmp

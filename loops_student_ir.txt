@@ -1,0 +1,57 @@
+function int main()
+  v0 := 0
+  v1 := 0
+  v2 := 1
+L0:
+  t0 := read v2
+  t1 := <= t0 5
+  branch t1 ? L1 : L3
+L1:
+  t2 := read v2
+  t3 := == t2 3
+  branch t3 ? L4 : L5
+L4:
+  jump L2
+L5:
+  v3 := 9
+  t4 := read v3
+  t5 := + t4 1
+  v3 := t5
+  t6 := read v0
+  t7 := read v2
+  t8 := + t6 t7
+  v0 := t8
+L2:
+  t9 := read v2
+  t10 := + t9 1
+  v2 := t10
+  jump L0
+L3:
+  branch 0 ? L8 : L7
+L8:
+  v1 := 1
+  branch 1 ? L6 : L7
+L6:
+  return 1
+L7:
+  branch 1 ? L9 : L11
+L11:
+  v1 := 2
+  branch 2 ? L9 : L10
+L9:
+  jump L10
+L10:
+  t11 := read v0
+  t12 := != t11 12
+  branch t12 ? L12 : L13
+L12:
+  return 1
+L13:
+  t13 := read v1
+  t14 := != t13 0
+  branch t14 ? L14 : L15
+L14:
+  return 1
+L15:
+  return 0
+end
