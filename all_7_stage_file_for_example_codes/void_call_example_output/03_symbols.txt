@@ -1,0 +1,16 @@
+functions:
+  noop: void (void) definitions=1 at 1:6
+  add: int (int, int) definitions=1 at 2:5
+  main: int (void) definitions=1 at 3:5
+scopes:
+  s0 kind=function parent=- depth=0 function=noop
+  s1 kind=function parent=- depth=0 function=add
+  s2 kind=function parent=- depth=0 function=main
+objects:
+  v0 parameter a scope=s1 depth=0 at 2:13
+  v1 parameter b scope=s1 depth=0 at 2:20
+resolutions:
+  2:32 a -> v0
+  2:36 b -> v1
+  4:5 noop -> noop
+  5:9 add -> add
