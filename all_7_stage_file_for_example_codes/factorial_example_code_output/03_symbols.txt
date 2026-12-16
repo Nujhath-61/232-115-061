@@ -1,0 +1,14 @@
+functions:
+  fact: int (int) definitions=1 at 1:5
+  main: int (void) definitions=1 at 2:5
+scopes:
+  s0 kind=function parent=- depth=0 function=main
+  s1 kind=function parent=- depth=0 function=fact
+objects:
+  v0 parameter n scope=s1 depth=0 at 6:14
+resolutions:
+  3:9 fact -> fact
+  7:9 n -> v0
+  8:12 n -> v0
+  8:16 fact -> fact
+  8:21 n -> v0
