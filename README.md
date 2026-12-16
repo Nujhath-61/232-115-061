@@ -78,4 +78,4 @@ Enforced resource limits are 32 KiB source, 4,000 tokens, 16 block/expression ne
 
     python3 -m unittest discover -s tests -v
 
-See docs/LANGUAGE.md for the grammar, docs/DEPENDENCIES.md for tool sources and setup, docs/DEVELOPER_REPORT.md for architecture, docs/VIVA_WALKTHROUGH.md for code pointers and rehearsal notes, docs/TRACEABILITY.md for individual SRS records, docs/TEST_RESULTS.md for observed checks, and docs/PROVENANCE.md for reused software and AI-assistance disclosure. Students should review and disclose the implementation under their course integrity rules.
+See docs/LANGUAGE.md for the grammar, docs/DEPENDENCIES.md for tool sources and setup, docs/DEVELOPER_REPORT.md for architecture, docs/TRACEABILITY.md for individual SRS records, docs/TEST_RESULTS.md for observed checks, and docs/PROVENANCE.md for reused software and AI-assistance disclosure. Students should review and disclose the implementation under their course integrity rules.
