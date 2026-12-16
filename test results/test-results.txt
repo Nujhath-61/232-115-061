@@ -1,0 +1,37 @@
+py_compile exit status: 0
+test_appendix_a_empty_program_parses_then_fails_semantic_main_rule (test_compiler.CompilerCases.test_appendix_a_empty_program_parses_then_fails_semantic_main_rule) ... ok
+test_appendix_a_precedence_grouping_declarations_and_nearest_else (test_compiler.CompilerCases.test_appendix_a_precedence_grouping_declarations_and_nearest_else) ... ok
+test_backend_failure_preserves_existing_assembly (test_compiler.CompilerCases.test_backend_failure_preserves_existing_assembly) ... ok
+test_backend_process_failure_reports_command_status_and_preserves_destination (test_compiler.CompilerCases.test_backend_process_failure_reports_command_status_and_preserves_destination) ... ok
+test_cli_command_errors_capabilities_and_output_routing (test_compiler.CompilerCases.test_cli_command_errors_capabilities_and_output_routing) ... ok
+test_cli_dumps_and_options (test_compiler.CompilerCases.test_cli_dumps_and_options) ... ok
+test_error_examples_fail_with_located_diagnostics_before_assembly (test_compiler.CompilerCases.test_error_examples_fail_with_located_diagnostics_before_assembly) ... ok
+test_ir_captures_values_before_later_side_effects (test_compiler.CompilerCases.test_ir_captures_values_before_later_side_effects) ... ok
+test_lexical_and_syntax_negative_cases (test_compiler.CompilerCases.test_lexical_and_syntax_negative_cases) ... ok
+test_lexical_identifiers_keywords_reserved_words_and_locations (test_compiler.CompilerCases.test_lexical_identifiers_keywords_reserved_words_and_locations) ... ok
+test_lexical_integer_literal_profile (test_compiler.CompilerCases.test_lexical_integer_literal_profile) ... ok
+test_lexical_operators_longest_match_and_directive_positions (test_compiler.CompilerCases.test_lexical_operators_longest_match_and_directive_positions) ... ok
+test_lexical_splicing_unicode_and_controlled_invalid_tokens (test_compiler.CompilerCases.test_lexical_splicing_unicode_and_controlled_invalid_tokens) ... ok
+test_lexical_whitespace_comments_and_boundaries (test_compiler.CompilerCases.test_lexical_whitespace_comments_and_boundaries) ... ok
+test_llvm_assembly_is_normalized_for_gnu_as (test_compiler.CompilerCases.test_llvm_assembly_is_normalized_for_gnu_as) ... ok
+test_one_hundred_distinct_malformed_inputs_are_bounded (test_compiler.CompilerCases.test_one_hundred_distinct_malformed_inputs_are_bounded) ... ok
+test_output_write_failures_report_io_error_and_preserve_destination (test_compiler.CompilerCases.test_output_write_failures_report_io_error_and_preserve_destination) ... ok
+test_positive_functions_and_dump_stages (test_compiler.CompilerCases.test_positive_functions_and_dump_stages) ... ok
+test_positive_grammar_and_expressions (test_compiler.CompilerCases.test_positive_grammar_and_expressions) ... ok
+test_representative_srs_programs (test_compiler.CompilerCases.test_representative_srs_programs) ... ok
+test_semantic_negative_cases (test_compiler.CompilerCases.test_semantic_negative_cases) ... ok
+test_source_diagnostics_include_code_and_location (test_compiler.CompilerCases.test_source_diagnostics_include_code_and_location) ... ok
+test_srs_minimum_boundaries (test_compiler.CompilerCases.test_srs_minimum_boundaries) ... ok
+test_statement_continue_targets_and_innermost_break (test_compiler.CompilerCases.test_statement_continue_targets_and_innermost_break) ... ok
+test_statement_for_optional_parts_and_initializer_scope (test_compiler.CompilerCases.test_statement_for_optional_parts_and_initializer_scope) ... ok
+test_statement_function_returns_and_final_return_rule (test_compiler.CompilerCases.test_statement_function_returns_and_final_return_rule) ... ok
+test_student_ir_has_stable_distinct_form_and_consistent_cfg (test_compiler.CompilerCases.test_student_ir_has_stable_distinct_form_and_consistent_cfg) ... ok
+test_symbol_dump_identifies_each_lexical_scope (test_compiler.CompilerCases.test_symbol_dump_identifies_each_lexical_scope) ... ok
+test_syntax_recovery_reports_independent_errors_without_emitting_assembly (test_compiler.CompilerCases.test_syntax_recovery_reports_independent_errors_without_emitting_assembly) ... ok
+test_student_pipeline_assembles_links_and_matches_expected_status (test_native.NativeAcceptance.test_student_pipeline_assembles_links_and_matches_expected_status) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 28.332s
+
+OK
+full test suite exit status: 0
